@@ -61,7 +61,7 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=De-pitcher&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117" alt="Noel's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=De-pitcher&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117" alt="Noel's GitHub Stats" />
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=De-pitcher&theme=dracula&hide_border=true&background=0D1117" alt="Noel's GitHub Streak" />
 </div>
